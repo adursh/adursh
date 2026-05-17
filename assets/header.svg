@@ -1,0 +1,94 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Adarsh GitHub profile header</title>
+  <desc id="desc">Animated profile banner with gradient glow, grid, and intro text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F111A"/>
+      <stop offset="0.5" stop-color="#141826"/>
+      <stop offset="1" stop-color="#10131F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="180" y1="0" x2="1020" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#7DD3FC" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#C084FC" stop-opacity="0.8"/>
+      <stop offset="0.8" stop-color="#67E8F9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 84) rotate(36) scale(340 180)">
+      <stop stop-color="#C084FC" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 298) rotate(24) scale(320 170)">
+      <stop stop-color="#67E8F9" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+
+  <ellipse cx="260" cy="84" rx="340" ry="180" fill="url(#glowA)">
+    <animate attributeName="cx" values="260;300;260" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="84;96;84" dur="8s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="930" cy="298" rx="320" ry="170" fill="url(#glowB)">
+    <animate attributeName="cx" values="930;890;930" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="298;286;298" dur="10s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <g opacity="0.9">
+    <rect x="74" y="70" width="270" height="34" rx="17" fill="#0F1422" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="98" cy="87" r="4" fill="#7DD3FC"/>
+    <circle cx="114" cy="87" r="4" fill="#C084FC"/>
+    <circle cx="130" cy="87" r="4" fill="#67E8F9"/>
+    <text x="154" y="92" fill="#BFC7D5" font-family="'JetBrains Mono', monospace" font-size="14">~/adursh</text>
+  </g>
+
+  <g>
+    <text x="74" y="176" fill="#E8ECF3" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700">Adarsh</text>
+    <text x="74" y="222" fill="#B7C0D4" font-family="'JetBrains Mono', monospace" font-size="24">full-stack developer</text>
+    <text x="74" y="276" fill="#A7B0C4" font-family="Inter, Arial, sans-serif" font-size="25">fast, minimal products with clean architecture</text>
+    <text x="74" y="314" fill="#A7B0C4" font-family="Inter, Arial, sans-serif" font-size="25">and thoughtful motion</text>
+  </g>
+
+  <g opacity="0.92">
+    <rect x="74" y="342" width="182" height="40" rx="20" fill="#D6BCFA"/>
+    <text x="105" y="368" fill="#161A29" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700">build / refine / ship</text>
+  </g>
+
+  <g opacity="0.75">
+    <line x1="682" y1="132" x2="1062" y2="132" stroke="url(#line)" stroke-width="2">
+      <animate attributeName="x1" values="640;700;640" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1020;1080;1020" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="746" y1="176" x2="1126" y2="176" stroke="url(#line)" stroke-width="2" stroke-opacity="0.72">
+      <animate attributeName="x1" values="746;706;746" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1126;1086;1126" dur="7s" repeatCount="indefinite"/>
+    </line>
+    <line x1="714" y1="220" x2="1094" y2="220" stroke="url(#line)" stroke-width="2" stroke-opacity="0.56">
+      <animate attributeName="x1" values="714;754;714" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1094;1134;1094" dur="5.5s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <g filter="url(#soft)">
+    <circle cx="1002" cy="110" r="8" fill="#C084FC">
+      <animate attributeName="cy" values="110;96;110" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0.95;0.45" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1098" cy="272" r="9" fill="#67E8F9">
+      <animate attributeName="cy" values="272;286;272" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="922" cy="330" r="7" fill="#7DD3FC">
+      <animate attributeName="cy" values="330;318;330" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;0.8;0.35" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

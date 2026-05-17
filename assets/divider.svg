@@ -1,0 +1,20 @@
+<svg width="1200" height="36" viewBox="0 0 1200 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="animated divider">
+  <defs>
+    <linearGradient id="dividerLine" x1="0" y1="18" x2="1200" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#67E8F9" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#C084FC" stop-opacity="0.9"/>
+      <stop offset="0.78" stop-color="#7DD3FC" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-10%" y="-300%" width="120%" height="700%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect x="80" y="17" width="1040" height="2" rx="1" fill="url(#dividerLine)"/>
+  <rect x="80" y="17" width="1040" height="2" rx="1" fill="url(#dividerLine)" filter="url(#blur)" opacity="0.85"/>
+  <circle cx="600" cy="18" r="4" fill="#E9D5FF">
+    <animate attributeName="cx" values="420;780;420" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
